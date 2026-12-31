@@ -364,6 +364,7 @@ class AppRepository(
             val serial = userManager.getSerialNumberForUser(user)
             val isWork = user != android.os.Process.myUserHandle()
             for (info in launcherApps.getActivityList(null, user)) {
+                if (info.label.toString().contains("microG", ignoreCase = true)) continue
                 val cn = info.componentName
                 val key = "${cn.packageName}/${cn.className}#$serial"
                 infos[key] = info
