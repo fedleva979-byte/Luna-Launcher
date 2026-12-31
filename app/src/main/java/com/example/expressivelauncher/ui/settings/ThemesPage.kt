@@ -19,6 +19,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.AcUnit
 import androidx.compose.material.icons.rounded.Animation
 import androidx.compose.material.icons.rounded.BlurOn
 import androidx.compose.material.icons.rounded.Call
@@ -86,6 +87,11 @@ fun ThemesPage(vm: LauncherViewModel) {
     }
     Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
         ThemeOptionsSection(vm, LauncherThemes.of(s.style))
+        SettingsSection("Новый год") {
+            ToggleItem(Icons.Rounded.AcUnit, "Новогодняя тема", "Снег и гирлянда на рабочем столе", s.newYear) { v ->
+                vm.updateSettings { it.copy(newYear = v) }
+            }
+        }
         SettingsSection(stringResource(R.string.appearance_mode)) { ThemeModeItem(vm) }
     }
 }

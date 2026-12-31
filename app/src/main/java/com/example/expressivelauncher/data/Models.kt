@@ -280,6 +280,8 @@ data class Settings(
     val blurBackground: Boolean = true,
     // Expressive: размытие и под меню стола, доком и т.п.; без него — только под меню приложений, виджетами, обоями
     val blurEverywhere: Boolean = false,
+    // Новогодняя тема: снег и гирлянда на рабочем столе
+    val newYear: Boolean = false,
     // Expressive: мягкое цветное свечение вокруг меню; 0 — выключено
     val glowStrength: Float = 0.6f,
     val autoKeyboard: Boolean = false,

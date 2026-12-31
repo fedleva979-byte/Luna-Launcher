@@ -434,6 +434,9 @@ class MainActivity : ComponentActivity(), HomeActions {
                         } else {
                         Box(Modifier.fillMaxSize().graphicsLayer { alpha = homeAlpha }) {
                             HomeScreen(vm, this@MainActivity, showDesktopPlugin = !showSettings && !onboarding)
+                            if (settings.newYear && !showSettings) {
+                                com.example.expressivelauncher.ui.components.NewYearOverlay(Modifier.matchParentSize())
+                            }
                         }
                         AnimatedVisibility(
                             visible = showSettings,

@@ -163,6 +163,7 @@ class SettingsStore(context: Context) {
             drawerOpacity = prefs.getFloat("drawerOpacity", d.drawerOpacity),
             blurBackground = prefs.getBoolean("blurBackground", d.blurBackground),
             blurEverywhere = prefs.getBoolean("blurEverywhere", d.blurEverywhere),
+            newYear = prefs.getBoolean("newYear", d.newYear),
             glowStrength = prefs.getFloat("glowStrength", d.glowStrength),
             autoKeyboard = prefs.getBoolean("autoKeyboard", d.autoKeyboard),
             autoLaunchSingle = prefs.getBoolean("autoLaunchSingle", d.autoLaunchSingle),
@@ -313,6 +314,7 @@ class SettingsStore(context: Context) {
             .putFloat("drawerOpacity", s.drawerOpacity)
             .putBoolean("blurBackground", s.blurBackground)
             .putBoolean("blurEverywhere", s.blurEverywhere)
+            .putBoolean("newYear", s.newYear)
             .putFloat("glowStrength", s.glowStrength)
             .putBoolean("autoKeyboard", s.autoKeyboard)
             .putBoolean("autoLaunchSingle", s.autoLaunchSingle)
