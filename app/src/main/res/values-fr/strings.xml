@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Expressive Launcher</string>
+    <string name="app_name">Luna Launcher</string>
     <string name="search_hint">Rechercher des applis et sur le Web</string>
     <string name="folder_default_name">Dossier</string>
     <string name="drag_remove">Retirer</string>
@@ -50,7 +50,7 @@
     <string name="set_backup">Sauvegarde</string>
     <string name="set_backup_hint">Exporter et importer les paramètres et la disposition</string>
     <string name="make_default">Définir comme accueil par défaut</string>
-    <string name="make_default_hint">Utiliser Expressive Launcher comme écran d’accueil</string>
+    <string name="make_default_hint">Utiliser Luna Launcher comme écran d’accueil</string>
     <string name="theme_mode">Thème</string>
     <string name="theme_system">Système</string>
     <string name="theme_light">Clair</string>
@@ -135,8 +135,8 @@
     <string name="gesture_settings">Paramètres du lanceur</string>
     <string name="a11y">Service d’accessibilité</string>
     <string name="a11y_hint">Requis sur certains appareils pour verrouiller l’écran par geste</string>
-    <string name="a11y_service_label">Gestes d’Expressive Launcher</string>
-    <string name="a11y_description">Permet à Expressive Launcher de verrouiller l’écran ou d’ouvrir les notifications par geste et d’afficher son écran de verrouillage au réveil si activé. Le contenu de l’écran n’est pas lu.</string>
+    <string name="a11y_service_label">Gestes d’Luna Launcher</string>
+    <string name="a11y_description">Permet à Luna Launcher de verrouiller l’écran ou d’ouvrir les notifications par geste et d’afficher son écran de verrouillage au réveil si activé. Le contenu de l’écran n’est pas lu.</string>
     <string name="need_a11y">Activez le service d’accessibilité dans les paramètres</string>
     <string name="export_layout">Exporter les paramètres et la disposition</string>
     <string name="export_hint">Enregistrer les paramètres, le thème et l’accueil dans un fichier</string>
@@ -149,7 +149,7 @@
     <string name="version">Version %s</string>
     <string name="no_browser">Aucun navigateur trouvé</string>
     <string name="hero_ready">Tout est prêt</string>
-    <string name="hero_ready_sub">Expressive Launcher est votre appli d’accueil</string>
+    <string name="hero_ready_sub">Luna Launcher est votre appli d’accueil</string>
     <string name="hero_almost">Presque terminé</string>
     <string name="hero_almost_sub">Utiliser par défaut pour l’accueil</string>
     <string name="hero_action">Définir par défaut</string>
@@ -450,7 +450,7 @@
     <string name="onb_allow">Autoriser</string>
     <string name="onb_default_title">Lanceur par défaut</string>
     <string name="onb_default_sub">Pour revenir ici avec le bouton Accueil et les gestes</string>
-    <string name="onb_default_done">Expressive Launcher est le lanceur par défaut</string>
+    <string name="onb_default_done">Luna Launcher est le lanceur par défaut</string>
     <string name="onb_make_default">Définir par défaut</string>
     <string name="onb_done_title">Tout est prêt</string>
     <string name="onb_done_sub">Votre accueil est prêt. Retrouvez vos choix dans les paramètres.</string>
@@ -514,7 +514,7 @@
     <string name="lock_screen_title">Écran de verrouillage</string>
     <string name="lock_screen_hint">Horloge, widgets et déverrouillage</string>
     <string name="lock_enable">Afficher au réveil</string>
-    <string name="lock_enable_hint">Afficher l’écran de verrouillage d’Expressive Launcher au réveil.</string>
+    <string name="lock_enable_hint">Afficher l’écran de verrouillage d’Luna Launcher au réveil.</string>
     <string name="lock_over_apps">Verrouillage par-dessus les applis</string>
     <string name="lock_over_apps_hint">Activez le service de gestes de cette version. Les versions normale et de débogage ont des services distincts.</string>
     <string name="lock_over_apps_active">Service de gestes actif.</string>
@@ -560,7 +560,7 @@
     <string name="lock_fp_position">Position de l’empreinte</string>
     <string name="lock_notif_position">Position des notifications</string>
     <string name="lock_notif_access">Accès aux notifications</string>
-    <string name="lock_notif_access_hint">Autoriser Expressive Launcher à afficher les notifications sur son écran de verrouillage.</string>
+    <string name="lock_notif_access_hint">Autoriser Luna Launcher à afficher les notifications sur son écran de verrouillage.</string>
     <string name="lock_notif_preview">Faites glisser les notifications verticalement</string>
     <string name="lock_accent">Accent du thème</string>
     <string name="lock_widgets">Widgets de verrouillage</string>
@@ -618,7 +618,7 @@
     <string name="ai_wake_word">Activation vocale « Kumo »</string>
     <string name="ai_wake_word_hint">Désactivée par défaut. Android affiche un point vert pendant l’écoute. Utilisez l’assistant système pour éviter la consommation en arrière-plan</string>
     <string name="ai_system_assist">Assistant système sans activité en arrière-plan</string>
-    <string name="ai_system_assist_hint">Définissez Expressive Launcher comme assistant Android et ouvrez Kumo par appui long sur Marche/Arrêt ou balayage depuis un angle</string>
+    <string name="ai_system_assist_hint">Définissez Luna Launcher comme assistant Android et ouvrez Kumo par appui long sur Marche/Arrêt ou balayage depuis un angle</string>
     <string name="ai_button_placement">Position du bouton</string>
     <string name="ai_btn_search_bar">Dans la barre de recherche</string>
     <string name="ai_btn_floating">Angle au-dessus du dock</string>

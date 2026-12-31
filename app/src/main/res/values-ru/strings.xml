@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Expressive Launcher</string>
+    <string name="app_name">Luna Launcher</string>
 
     <!-- Home -->
     <string name="search_hint">Поиск приложений и в интернете</string>
@@ -60,7 +60,7 @@
     <string name="set_backup">Резервная копия</string>
     <string name="set_backup_hint">Экспорт и импорт настроек и раскладки</string>
     <string name="make_default">Сделать основным лаунчером</string>
-    <string name="make_default_hint">Использовать Expressive Launcher как рабочий стол</string>
+    <string name="make_default_hint">Использовать Luna Launcher как рабочий стол</string>
 
     <!-- Settings: appearance -->
     <string name="theme_mode">Тема</string>
@@ -155,8 +155,8 @@
     <string name="gesture_settings">Настройки лаунчера</string>
     <string name="a11y">Служба специальных возможностей</string>
     <string name="a11y_hint">Нужна для блокировки экрана жестом на некоторых устройствах</string>
-    <string name="a11y_service_label">Жесты Expressive Launcher</string>
-    <string name="a11y_description">Позволяет блокировать экран и открывать шторку уведомлений по жесту, а также показывать экран блокировки Expressive Launcher при пробуждении, если он включён. Содержимое экрана не читается.</string>
+    <string name="a11y_service_label">Жесты Luna Launcher</string>
+    <string name="a11y_description">Позволяет блокировать экран и открывать шторку уведомлений по жесту, а также показывать экран блокировки Luna Launcher при пробуждении, если он включён. Содержимое экрана не читается.</string>
     <string name="need_a11y">Включите службу специальных возможностей в настройках</string>
 
     <!-- Settings: backup -->
@@ -171,7 +171,7 @@
     <string name="version">Версия %s</string>
     <string name="no_browser">Браузер не найден</string>
     <string name="hero_ready">Всё готово</string>
-    <string name="hero_ready_sub">Expressive Launcher — ваш рабочий стол</string>
+    <string name="hero_ready_sub">Luna Launcher — ваш рабочий стол</string>
     <string name="hero_almost">Почти готово</string>
     <string name="hero_almost_sub">Сделайте его основным лаунчером</string>
     <string name="hero_action">Сделать основным</string>
@@ -484,7 +484,7 @@
     <string name="onb_allow">Разрешить</string>
     <string name="onb_default_title">Лаунчер по умолчанию</string>
     <string name="onb_default_sub">Чтобы кнопка «Домой» и жесты вели сюда</string>
-    <string name="onb_default_done">Expressive Launcher — лаунчер по умолчанию</string>
+    <string name="onb_default_done">Luna Launcher — лаунчер по умолчанию</string>
     <string name="onb_make_default">Сделать по умолчанию</string>
     <string name="onb_done_title">Всё готово</string>
     <string name="onb_done_sub">Рабочий стол настроен. Всё, что вы выбрали, есть в настройках.</string>
@@ -548,9 +548,9 @@
     <string name="lock_screen_title">Экран блокировки</string>
     <string name="lock_screen_hint">Часы, виджеты и оформление разблокировки</string>
     <string name="lock_enable">Показывать при пробуждении</string>
-    <string name="lock_enable_hint">Показывать экран блокировки Expressive Launcher при пробуждении.</string>
+    <string name="lock_enable_hint">Показывать экран блокировки Luna Launcher при пробуждении.</string>
     <string name="lock_over_apps">Блокировка поверх приложений</string>
-    <string name="lock_over_apps_hint">Включите службу жестов для этой версии Expressive Launcher. У обычной и отладочной версий разные службы.</string>
+    <string name="lock_over_apps_hint">Включите службу жестов для этой версии Luna Launcher. У обычной и отладочной версий разные службы.</string>
     <string name="lock_over_apps_active">Служба жестов этой версии активна.</string>
     <string name="lock_over_apps_reconnect">Служба отвязалась после обновления — выключите и снова включите её в Спец. возможностях.</string>
     <string name="lock_system_security">Защита устройства</string>
@@ -594,7 +594,7 @@
     <string name="lock_fp_position">Положение отпечатка</string>
     <string name="lock_notif_position">Положение уведомлений</string>
     <string name="lock_notif_access">Доступ к уведомлениям</string>
-    <string name="lock_notif_access_hint">Разрешите Expressive Launcher показывать уведомления на своём экране блокировки.</string>
+    <string name="lock_notif_access_hint">Разрешите Luna Launcher показывать уведомления на своём экране блокировки.</string>
     <string name="lock_notif_preview">Уведомления — тяните вверх/вниз</string>
     <string name="lock_accent">Акцент темы</string>
     <string name="lock_widgets">Виджеты экрана блокировки</string>
@@ -653,7 +653,7 @@
     <string name="ai_wake_word">Голосовой вызов «Кумо»</string>
     <string name="ai_wake_word_hint">По умолчанию выключено. Android не даёт сторонним приложениям слушать слово без зелёного значка микрофона — используйте системный вызов ниже для 0% расхода батареи</string>
     <string name="ai_system_assist">Системный вызов без фона</string>
-    <string name="ai_system_assist_hint">Назначьте Expressive Launcher цифровым помощником Android — вызов Кумо удержанием кнопки питания или свайпом из угла (0% батареи и без зелёного значка)</string>
+    <string name="ai_system_assist_hint">Назначьте Luna Launcher цифровым помощником Android — вызов Кумо удержанием кнопки питания или свайпом из угла (0% батареи и без зелёного значка)</string>
     <string name="ai_button_placement">Кнопка вызова</string>
     <string name="ai_btn_search_bar">В строке поиска</string>
     <string name="ai_btn_floating">Справа над доком</string>

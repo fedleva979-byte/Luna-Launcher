@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Expressive Launcher</string>
+    <string name="app_name">Luna Launcher</string>
     <string name="search_hint">Apps und Web durchsuchen</string>
     <string name="folder_default_name">Ordner</string>
     <string name="drag_remove">Entfernen</string>
@@ -50,7 +50,7 @@
     <string name="set_backup">Sicherung</string>
     <string name="set_backup_hint">Einstellungen und Layout übertragen</string>
     <string name="make_default">Als Standard-Start-App festlegen</string>
-    <string name="make_default_hint">Expressive Launcher als Startbildschirm verwenden</string>
+    <string name="make_default_hint">Luna Launcher als Startbildschirm verwenden</string>
     <string name="theme_mode">Design</string>
     <string name="theme_system">System</string>
     <string name="theme_light">Hell</string>
@@ -135,8 +135,8 @@
     <string name="gesture_settings">Launcher-Einstellungen</string>
     <string name="a11y">Bedienungshilfedienst</string>
     <string name="a11y_hint">Auf einigen Geräten zum Sperren per Geste erforderlich</string>
-    <string name="a11y_service_label">Gesten von Expressive Launcher</string>
-    <string name="a11y_description">Erlaubt Expressive Launcher, den Bildschirm per Geste zu sperren, Benachrichtigungen zu öffnen und beim Aufwecken den eigenen Sperrbildschirm anzuzeigen, falls aktiviert. Bildschirminhalte werden nicht gelesen.</string>
+    <string name="a11y_service_label">Gesten von Luna Launcher</string>
+    <string name="a11y_description">Erlaubt Luna Launcher, den Bildschirm per Geste zu sperren, Benachrichtigungen zu öffnen und beim Aufwecken den eigenen Sperrbildschirm anzuzeigen, falls aktiviert. Bildschirminhalte werden nicht gelesen.</string>
     <string name="need_a11y">Bedienungshilfedienst in den Einstellungen aktivieren</string>
     <string name="export_layout">Einstellungen und Layout exportieren</string>
     <string name="export_hint">Einstellungen, Design und Startbildschirm in einer Datei speichern</string>
@@ -149,7 +149,7 @@
     <string name="version">Version %s</string>
     <string name="no_browser">Kein Browser gefunden</string>
     <string name="hero_ready">Alles bereit</string>
-    <string name="hero_ready_sub">Expressive Launcher ist deine Start-App</string>
+    <string name="hero_ready_sub">Luna Launcher ist deine Start-App</string>
     <string name="hero_almost">Fast geschafft</string>
     <string name="hero_almost_sub">Als Standard-Start-App verwenden</string>
     <string name="hero_action">Als Standard festlegen</string>
@@ -450,7 +450,7 @@
     <string name="onb_allow">Erlauben</string>
     <string name="onb_default_title">Standard-Launcher</string>
     <string name="onb_default_sub">Damit Starttaste und Gesten hierher führen</string>
-    <string name="onb_default_done">Expressive Launcher ist dein Standard-Launcher</string>
+    <string name="onb_default_done">Luna Launcher ist dein Standard-Launcher</string>
     <string name="onb_make_default">Als Standard festlegen</string>
     <string name="onb_done_title">Alles bereit</string>
     <string name="onb_done_sub">Dein Startbildschirm ist bereit. Alles findest du in den Einstellungen.</string>
@@ -514,7 +514,7 @@
     <string name="lock_screen_title">Sperrbildschirm</string>
     <string name="lock_screen_hint">Uhr, Widgets und Entsperren</string>
     <string name="lock_enable">Beim Aufwecken anzeigen</string>
-    <string name="lock_enable_hint">Beim Aufwecken den Sperrbildschirm von Expressive Launcher anzeigen.</string>
+    <string name="lock_enable_hint">Beim Aufwecken den Sperrbildschirm von Luna Launcher anzeigen.</string>
     <string name="lock_over_apps">Sperrbildschirm über Apps</string>
     <string name="lock_over_apps_hint">Gestendienst dieser Version aktivieren. Standard- und Debugversion haben eigene Dienste.</string>
     <string name="lock_over_apps_active">Gestendienst aktiv.</string>
@@ -560,7 +560,7 @@
     <string name="lock_fp_position">Fingerabdruckposition</string>
     <string name="lock_notif_position">Benachrichtigungsposition</string>
     <string name="lock_notif_access">Benachrichtigungszugriff</string>
-    <string name="lock_notif_access_hint">Expressive Launcher darf Benachrichtigungen auf seinem Sperrbildschirm anzeigen.</string>
+    <string name="lock_notif_access_hint">Luna Launcher darf Benachrichtigungen auf seinem Sperrbildschirm anzeigen.</string>
     <string name="lock_notif_preview">Benachrichtigungen nach oben oder unten ziehen</string>
     <string name="lock_accent">Designakzent</string>
     <string name="lock_widgets">Sperrbildschirm-Widgets</string>
@@ -618,7 +618,7 @@
     <string name="ai_wake_word">Sprachaktivierung „Kumo“</string>
     <string name="ai_wake_word_hint">Standardmäßig aus. Android zeigt beim Zuhören einen grünen Punkt. Der Systemassistent vermeidet Stromverbrauch im Hintergrund</string>
     <string name="ai_system_assist">Systemassistent ohne Hintergrundaktivität</string>
-    <string name="ai_system_assist_hint">Expressive Launcher als Android-Assistent festlegen und Kumo per Ein/Aus-Taste oder Wischen aus der Ecke öffnen</string>
+    <string name="ai_system_assist_hint">Luna Launcher als Android-Assistent festlegen und Kumo per Ein/Aus-Taste oder Wischen aus der Ecke öffnen</string>
     <string name="ai_button_placement">Tastenposition</string>
     <string name="ai_btn_search_bar">In der Suchleiste</string>
     <string name="ai_btn_floating">Ecke über dem Dock</string>

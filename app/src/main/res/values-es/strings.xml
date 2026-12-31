@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Expressive Launcher</string>
+    <string name="app_name">Luna Launcher</string>
     <string name="search_hint">Buscar apps y en Internet</string>
     <string name="folder_default_name">Carpeta</string>
     <string name="drag_remove">Quitar</string>
@@ -50,7 +50,7 @@
     <string name="set_backup">Copia de seguridad</string>
     <string name="set_backup_hint">Exportar e importar ajustes y diseño</string>
     <string name="make_default">Usar como inicio predeterminado</string>
-    <string name="make_default_hint">Usar Expressive Launcher como pantalla de inicio</string>
+    <string name="make_default_hint">Usar Luna Launcher como pantalla de inicio</string>
     <string name="theme_mode">Tema</string>
     <string name="theme_system">Sistema</string>
     <string name="theme_light">Claro</string>
@@ -135,8 +135,8 @@
     <string name="gesture_settings">Ajustes del lanzador</string>
     <string name="a11y">Servicio de accesibilidad</string>
     <string name="a11y_hint">Necesario para bloquear la pantalla con gestos en algunos dispositivos</string>
-    <string name="a11y_service_label">Gestos de Expressive Launcher</string>
-    <string name="a11y_description">Permite bloquear la pantalla o abrir notificaciones con gestos y mostrar la pantalla de bloqueo de Expressive Launcher al activar el dispositivo si está habilitada. No lee la pantalla.</string>
+    <string name="a11y_service_label">Gestos de Luna Launcher</string>
+    <string name="a11y_description">Permite bloquear la pantalla o abrir notificaciones con gestos y mostrar la pantalla de bloqueo de Luna Launcher al activar el dispositivo si está habilitada. No lee la pantalla.</string>
     <string name="need_a11y">Activa el servicio de accesibilidad en Ajustes</string>
     <string name="export_layout">Exportar ajustes y diseño</string>
     <string name="export_hint">Guardar ajustes, tema e inicio en un archivo</string>
@@ -149,7 +149,7 @@
     <string name="version">Versión %s</string>
     <string name="no_browser">No se encontró un navegador</string>
     <string name="hero_ready">Todo listo</string>
-    <string name="hero_ready_sub">Expressive Launcher es tu aplicación de inicio</string>
+    <string name="hero_ready_sub">Luna Launcher es tu aplicación de inicio</string>
     <string name="hero_almost">Ya casi está</string>
     <string name="hero_almost_sub">Establecer como inicio predeterminado</string>
     <string name="hero_action">Usar por defecto</string>
@@ -450,7 +450,7 @@
     <string name="onb_allow">Permitir</string>
     <string name="onb_default_title">Lanzador predeterminado</string>
     <string name="onb_default_sub">Para volver aquí con el botón Inicio y los gestos</string>
-    <string name="onb_default_done">Expressive Launcher es tu lanzador predeterminado</string>
+    <string name="onb_default_done">Luna Launcher es tu lanzador predeterminado</string>
     <string name="onb_make_default">Usar por defecto</string>
     <string name="onb_done_title">Todo listo</string>
     <string name="onb_done_sub">Tu inicio está listo. Tus opciones están en Ajustes.</string>
@@ -514,7 +514,7 @@
     <string name="lock_screen_title">Pantalla de bloqueo</string>
     <string name="lock_screen_hint">Reloj, widgets y desbloqueo</string>
     <string name="lock_enable">Mostrar al activar</string>
-    <string name="lock_enable_hint">Mostrar el bloqueo de Expressive Launcher al activar el dispositivo.</string>
+    <string name="lock_enable_hint">Mostrar el bloqueo de Luna Launcher al activar el dispositivo.</string>
     <string name="lock_over_apps">Bloqueo sobre apps</string>
     <string name="lock_over_apps_hint">Activa el servicio de gestos de esta versión. Las versiones normal y de depuración tienen servicios distintos.</string>
     <string name="lock_over_apps_active">Servicio de gestos activo.</string>
@@ -560,7 +560,7 @@
     <string name="lock_fp_position">Posición de la huella</string>
     <string name="lock_notif_position">Posición de notificaciones</string>
     <string name="lock_notif_access">Acceso a notificaciones</string>
-    <string name="lock_notif_access_hint">Permitir que Expressive Launcher muestre notificaciones en su pantalla de bloqueo.</string>
+    <string name="lock_notif_access_hint">Permitir que Luna Launcher muestre notificaciones en su pantalla de bloqueo.</string>
     <string name="lock_notif_preview">Arrastra las notificaciones arriba o abajo</string>
     <string name="lock_accent">Acento del tema</string>
     <string name="lock_widgets">Widgets de bloqueo</string>
@@ -618,7 +618,7 @@
     <string name="ai_wake_word">Activación por voz «Kumo»</string>
     <string name="ai_wake_word_hint">Desactivada por defecto. Android muestra un indicador verde al escuchar. Usa el asistente del sistema para evitar consumo en segundo plano</string>
     <string name="ai_system_assist">Asistente del sistema sin actividad de fondo</string>
-    <string name="ai_system_assist_hint">Elige Expressive Launcher como asistente de Android para abrir Kumo manteniendo pulsado el botón de encendido o deslizando desde una esquina</string>
+    <string name="ai_system_assist_hint">Elige Luna Launcher como asistente de Android para abrir Kumo manteniendo pulsado el botón de encendido o deslizando desde una esquina</string>
     <string name="ai_button_placement">Posición del botón</string>
     <string name="ai_btn_search_bar">En la barra de búsqueda</string>
     <string name="ai_btn_floating">Esquina sobre el dock</string>

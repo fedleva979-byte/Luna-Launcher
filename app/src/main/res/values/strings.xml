@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Expressive Launcher</string>
+    <string name="app_name">Luna Launcher</string>
 
     <!-- Home -->
     <string name="search_hint">Search apps and the web</string>
@@ -58,7 +58,7 @@
     <string name="set_backup">Backup</string>
     <string name="set_backup_hint">Export and import settings and layout</string>
     <string name="make_default">Make default home app</string>
-    <string name="make_default_hint">Use Expressive Launcher as your home screen</string>
+    <string name="make_default_hint">Use Luna Launcher as your home screen</string>
 
     <!-- Settings: appearance -->
     <string name="theme_mode">Theme</string>
@@ -153,8 +153,8 @@
     <string name="gesture_settings">Launcher settings</string>
     <string name="a11y">Accessibility service</string>
     <string name="a11y_hint">Needed for locking the screen with a gesture on some devices</string>
-    <string name="a11y_service_label">Expressive Launcher gestures</string>
-    <string name="a11y_description">Lets Expressive Launcher lock the screen or open notifications from gestures, and show its lock screen when the device wakes, if enabled. It does not read screen content.</string>
+    <string name="a11y_service_label">Luna Launcher gestures</string>
+    <string name="a11y_description">Lets Luna Launcher lock the screen or open notifications from gestures, and show its lock screen when the device wakes, if enabled. It does not read screen content.</string>
     <string name="need_a11y">Enable the accessibility service in settings</string>
 
     <!-- Settings: backup -->
@@ -169,7 +169,7 @@
     <string name="version">Version %s</string>
     <string name="no_browser">No browser found</string>
     <string name="hero_ready">All set</string>
-    <string name="hero_ready_sub">Expressive Launcher is your home app</string>
+    <string name="hero_ready_sub">Luna Launcher is your home app</string>
     <string name="hero_almost">Almost there</string>
     <string name="hero_almost_sub">Make it your default home app</string>
     <string name="hero_action">Set as default</string>
@@ -480,7 +480,7 @@
     <string name="onb_allow">Allow</string>
     <string name="onb_default_title">Default launcher</string>
     <string name="onb_default_sub">So that the Home button and gestures bring you here</string>
-    <string name="onb_default_done">Expressive Launcher is your default launcher</string>
+    <string name="onb_default_done">Luna Launcher is your default launcher</string>
     <string name="onb_make_default">Make default</string>
     <string name="onb_done_title">All set</string>
     <string name="onb_done_sub">Your home screen is ready. Everything you chose is in Settings.</string>
@@ -544,9 +544,9 @@
     <string name="lock_screen_title">Lock screen</string>
     <string name="lock_screen_hint">Clock, widgets and unlock appearance</string>
     <string name="lock_enable">Show on wake</string>
-    <string name="lock_enable_hint">Show the Expressive Launcher lock screen when the device wakes.</string>
+    <string name="lock_enable_hint">Show the Luna Launcher lock screen when the device wakes.</string>
     <string name="lock_over_apps">Lock screen over apps</string>
-    <string name="lock_over_apps_hint">Enable the gestures service for this version of Expressive Launcher. The regular and debug versions have separate services.</string>
+    <string name="lock_over_apps_hint">Enable the gestures service for this version of Luna Launcher. The regular and debug versions have separate services.</string>
     <string name="lock_over_apps_active">The gestures service for this version is active.</string>
     <string name="lock_over_apps_reconnect">Service detached after update — toggle it off and back on in Accessibility.</string>
     <string name="lock_system_security">Device security</string>
@@ -590,7 +590,7 @@
     <string name="lock_fp_position">Fingerprint position</string>
     <string name="lock_notif_position">Notifications position</string>
     <string name="lock_notif_access">Notification access</string>
-    <string name="lock_notif_access_hint">Allow Expressive Launcher to display notifications on its lock screen.</string>
+    <string name="lock_notif_access_hint">Allow Luna Launcher to display notifications on its lock screen.</string>
     <string name="lock_notif_preview">Notifications — drag up/down</string>
     <string name="lock_accent">Theme accent</string>
     <string name="lock_widgets">Lock screen widgets</string>
@@ -649,7 +649,7 @@
     <string name="ai_wake_word">Voice activation “Kumo”</string>
     <string name="ai_wake_word_hint">Off by default. Android requires the green mic indicator for any non-system app listening for voice — use System Assistant below for 0% background battery</string>
     <string name="ai_system_assist">System assistant trigger (zero background)</string>
-    <string name="ai_system_assist_hint">Set Expressive Launcher as Android’s default digital assistant to summon Kumo via power button hold or corner swipe (0% battery, no mic dot)</string>
+    <string name="ai_system_assist_hint">Set Luna Launcher as Android’s default digital assistant to summon Kumo via power button hold or corner swipe (0% battery, no mic dot)</string>
     <string name="ai_button_placement">Launcher button placement</string>
     <string name="ai_btn_search_bar">Inside search bar</string>
     <string name="ai_btn_floating">Corner above dock</string>
